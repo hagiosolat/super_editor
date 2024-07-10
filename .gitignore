@@ -5,4 +5,5 @@
 ios_text_example/
 android_text_example/
 
-.vscode
+config.bat
+node_modules
